@@ -1,15 +1,15 @@
 <scheme name="Elite_Matrix" version="142" parent_scheme="Darcula">
   <option name="FONT_SCALE" value="1.0" />
   <metaInfo>
-    <property name="modified">2020-01-16T12:33:11</property>
-    <property name="rainbow Default language">true</property>
+    <property name="ide">PhpStorm</property>
+    <property name="ideVersion">2024.1.0.0</property>
+    <property name="originalScheme">Elite_Matrix</property>
   </metaInfo>
   <option name="LINE_SPACING" value="1.0" />
   <option name="EDITOR_FONT_SIZE" value="16" />
   <option name="EDITOR_FONT_NAME" value="Monaco" />
   <option name="CONSOLE_FONT_NAME" value="Monaco" />
-  <option name="CONSOLE_FONT_SIZE" value="14" />
-  <option name="EDITOR_QUICK_DOC_FONT_SIZE" value="LARGE" />
+  <option name="CONSOLE_FONT_SIZE" value="15" />
   <colors>
     <option name="ADDED_LINES_COLOR" value="48954c" />
     <option name="CARET_COLOR" value="db33" />
@@ -114,7 +114,7 @@
     </option>
     <option name="CONSOLE_GRAY_OUTPUT">
       <value>
-        <option name="FOREGROUND" value="595959" />
+        <option name="FOREGROUND" value="ffffff" />
       </value>
     </option>
     <option name="CONSOLE_GREEN_OUTPUT">
@@ -61543,6 +61543,11 @@
       </value>
     </option>
     <option name="PHP_PARAMETER" baseAttributes="DEFAULT_PARAMETER" />
+    <option name="PHP_PREDEFINED SYMBOL">
+      <value>
+        <option name="FOREGROUND" value="40ffff" />
+      </value>
+    </option>
     <option name="PHP_SCRIPTING_BACKGROUND">
       <value>
         <option name="BACKGROUND" value="5d" />
@@ -61604,7 +61609,6 @@
         <option name="FOREGROUND" value="ffa0a0" />
       </value>
     </option>
-    <option name="REST.INTERPRETED" baseAttributes="DEFAULT_IDENTIFIER" />
     <option name="REST.LINE_COMMENT">
       <value>
         <option name="FOREGROUND" value="80a0ff" />
