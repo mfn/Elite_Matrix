@@ -2,7 +2,7 @@
   <option name="FONT_SCALE" value="1.0" />
   <metaInfo>
     <property name="ide">PhpStorm</property>
-    <property name="ideVersion">2024.1.0.0</property>
+    <property name="ideVersion">2026.3.2.0.0</property>
     <property name="originalScheme">Elite_Matrix</property>
   </metaInfo>
   <option name="LINE_SPACING" value="1.0" />
@@ -11,27 +11,27 @@
   <option name="CONSOLE_FONT_NAME" value="Monaco" />
   <option name="CONSOLE_FONT_SIZE" value="15" />
   <colors>
-    <option name="ADDED_LINES_COLOR" value="48954c" />
-    <option name="CARET_COLOR" value="db33" />
-    <option name="CARET_ROW_COLOR" value="ff" />
+    <option name="ADDED_LINES_COLOR" value="48954C" />
+    <option name="CARET_COLOR" value="00DB33" />
+    <option name="CARET_ROW_COLOR" value="0000FF" />
     <option name="CONSOLE_BACKGROUND_KEY" value="" />
-    <option name="FILESTATUS_IDEA_FILESTATUS_DELETED_FROM_FILE_SYSTEM" value="6c6c95" />
-    <option name="FILESTATUS_MERGED" value="9877aa" />
-    <option name="FILESTATUS_MODIFIED" value="6896bb" />
-    <option name="FILESTATUS_NOT_CHANGED_IMMEDIATE" value="6896bb" />
-    <option name="FILESTATUS_NOT_CHANGED_RECURSIVE" value="6896bb" />
-    <option name="GUTTER_BACKGROUND" value="5d" />
+    <option name="FILESTATUS_IDEA_FILESTATUS_DELETED_FROM_FILE_SYSTEM" value="6C6C95" />
+    <option name="FILESTATUS_MERGED" value="9877AA" />
+    <option name="FILESTATUS_MODIFIED" value="6896BB" />
+    <option name="FILESTATUS_NOT_CHANGED_IMMEDIATE" value="6896BB" />
+    <option name="FILESTATUS_NOT_CHANGED_RECURSIVE" value="6896BB" />
+    <option name="GUTTER_BACKGROUND" value="00005D" />
     <option name="INDENT_GUIDE" value="323446" />
-    <option name="LINE_NUMBERS_COLOR" value="ffff25" />
-    <option name="METHOD_SEPARATORS_COLOR" value="4c42d8" />
-    <option name="MODIFIED_LINES_COLOR" value="ffe057" />
+    <option name="LINE_NUMBERS_COLOR" value="FFFF25" />
+    <option name="METHOD_SEPARATORS_COLOR" value="4C42D8" />
+    <option name="MODIFIED_LINES_COLOR" value="FFE057" />
     <option name="READONLY_BACKGROUND" value="" />
     <option name="RIGHT_MARGIN_COLOR" value="323446" />
-    <option name="SELECTED_INDENT_GUIDE" value="4f5572" />
-    <option name="SOFT_WRAP_SIGN_COLOR" value="c7c7c7" />
+    <option name="SELECTED_INDENT_GUIDE" value="4F5572" />
+    <option name="SOFT_WRAP_SIGN_COLOR" value="C7C7C7" />
     <option name="TEARLINE_COLOR" value="545454" />
-    <option name="VISUAL_INDENT_GUIDE" value="1a1a1a" />
-    <option name="WHITESPACES" value="2e2e2e" />
+    <option name="VISUAL_INDENT_GUIDE" value="1A1A1A" />
+    <option name="WHITESPACES" value="2E2E2E" />
   </colors>
   <attributes>
     <option name="BAD_CHARACTER">
@@ -84,6 +84,47 @@
     <option name="BLINKING_HIGHLIGHTS_ATTRIBUTES">
       <value>
         <option name="EFFECT_COLOR" value="8080" />
+      </value>
+    </option>
+    <option name="BLOCK_TERMINAL_BLACK">
+      <value>
+        <option name="FOREGROUND" value="0" />
+        <option name="BACKGROUND" value="3c3f41" />
+      </value>
+    </option>
+    <option name="BLOCK_TERMINAL_BLUE">
+      <value>
+        <option name="FOREGROUND" value="b1c5ff" />
+      </value>
+    </option>
+    <option name="BLOCK_TERMINAL_CYAN">
+      <value>
+        <option name="FOREGROUND" value="b2b2" />
+      </value>
+    </option>
+    <option name="BLOCK_TERMINAL_GREEN">
+      <value>
+        <option name="FOREGROUND" value="c200" />
+      </value>
+    </option>
+    <option name="BLOCK_TERMINAL_MAGENTA">
+      <value>
+        <option name="FOREGROUND" value="ff00ff" />
+      </value>
+    </option>
+    <option name="BLOCK_TERMINAL_RED">
+      <value>
+        <option name="FOREGROUND" value="ff0000" />
+      </value>
+    </option>
+    <option name="BLOCK_TERMINAL_WHITE">
+      <value>
+        <option name="FOREGROUND" value="ffffff" />
+      </value>
+    </option>
+    <option name="BLOCK_TERMINAL_YELLOW">
+      <value>
+        <option name="FOREGROUND" value="ffcc00" />
       </value>
     </option>
     <option name="BREAKPOINT_ATTRIBUTES">
@@ -162,7 +203,6 @@
       <value>
         <option name="FOREGROUND" value="80a0ff" />
         <option name="EFFECT_COLOR" value="80a0ff" />
-        <option name="EFFECT_TYPE" value="1" />
       </value>
     </option>
     <option name="Comment">
